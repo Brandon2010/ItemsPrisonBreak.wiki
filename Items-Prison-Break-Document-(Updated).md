@@ -15,11 +15,13 @@ The mechanisms and policies can be moving while the player is trying to pass the
 *  Main Menu (Play and Continue Button)
 *  Level Select (The overview of all levels and completed levels) 
 *  Gameplay
+
 ## Controls/Input
 **Dragging based controls**
 * Dragging the hand to throw items into the opposite direction
 * Dragging the hand to make the hand far from one fix point, the distance
 * would represent the strength
+
 ## Classes/CCBs
 * Scenes
 * Main Menu
@@ -33,6 +35,7 @@ The mechanisms and policies can be moving while the player is trying to pass the
 * Gates
 * Tools (e.g. Money, Tooth Brush, Stone) 
 * Gate Control Mechanisms
+
 # MVP Milestones
 ## Week 1 (2/10 – 2/13/2015)
 * Implement platformer physics
