@@ -1,3 +1,4 @@
+# MILESTONES
 Week 6 (3/18 - 3/24/2015) - Game Mechanism
 
 Develop item switching mechanism
