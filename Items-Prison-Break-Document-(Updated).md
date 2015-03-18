@@ -44,24 +44,35 @@ The mechanisms and policies can be moving while the player is trying to pass the
 * Moving policies
 * Moving gate control mechanisms
 * Control Scheme for throwing items
+
 ## Week 2 (2/16 – 2/20/2015) - finishing a playable build
 * Design layout of one single prison cell
-* Integrate gate control mechanism and throwing items to finish opening gate Week 3 (2/23 – 2/27/2015)
+* Integrate gate control mechanism and throwing items to finish opening gate 
+
+## Week 3 (2/23 – 2/27/2015)
 * Finish and polish gate control mechanism and items’ throwing
 * More Level design
-Week 4 (3/2 – 3/6/2015)
+
+## Week 4 (3/2 – 3/6/2015)
 * Save user data – the progress of the player and how many items he has
 * collected
 * Level Select Scene
-Week 5 (3/9 – 3/13/2015) – Spring Break
-Week 6 (3/18 - 3/24/2015) - Game Mechanism
+
+## Week 5 (3/9 – 3/13/2015) – Spring Break
+
+## Week 6 (3/18 - 3/24/2015) - Game Mechanism
 * Develop item switching mechanism
 * Show number of remaining items
 * Enrich throwing item types (at least 1)
 * Enrich level design
 * Design level layout for level 2
-Week 7 (3/25 - 3/31/2015) - Level selection / Level 2
-Week 8 (4/1 - 4/7) - Refine item / obstacle design
-Week 9 (4/8 - 4/14) - Level 3 / Polish interactions
-Week 10 (4/15 - 4/21) - Level 4
-Week 11 (4/22 - 4/28) - Level 5 / Game test / Final refinement
+
+## Week 7 (3/25 - 3/31/2015) - Level selection / Level 2
+
+## Week 8 (4/1 - 4/7) - Refine item / obstacle design
+
+## Week 9 (4/8 - 4/14) - Level 3 / Polish interactions
+
+## Week 10 (4/15 - 4/21) - Level 4
+
+## Week 11 (4/22 - 4/28) - Level 5 / Game test / Final refinement
