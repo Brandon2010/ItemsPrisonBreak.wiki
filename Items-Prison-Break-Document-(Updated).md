@@ -9,6 +9,7 @@ The levels in the game would be based on the combination of one or more situatio
 * The gate is in front of the player but the mechanism to open the gate is far from the range the player can reach because of blocking by the gate.
 * Polices are patrolling and the escaping player may be found by them. Levels may introduce new mechanics or test the player recall of old mechanics to pass.
 The mechanisms and policies can be moving while the player is trying to pass the level, but the player would be in a fix spot and only use dragging to control the strength and direction of the item throwing. Considering each level needs to separate the player and the mechanisms with a relative large distance, all levels would be laid out horizontally.
+
 # Technical 
 ## Scenes
 *  Main Menu (Play and Continue Button)
