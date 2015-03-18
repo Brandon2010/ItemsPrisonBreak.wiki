@@ -15,8 +15,8 @@ The mechanisms and policies can be moving while the player is trying to pass the
 *  Main Menu (Play and Continue Button)
 *  Level Select (The overview of all levels and completed levels) 
 *  Gameplay
-     * Controls/Input
-     * Dragging based controls
+## Controls/Input
+**Dragging based controls**
 * Dragging the hand to throw items into the opposite direction
 * Dragging the hand to make the hand far from one fix point, the distance
 * would represent the strength
@@ -26,20 +26,22 @@ The mechanisms and policies can be moving while the player is trying to pass the
 * Level Select
 * Gameplay
 * Nodes/Sprites
-* Entity (abstract superclass) u Player
+* Entity (abstract superclass)  
+* Player
 * Police
 * Object (abstract superclass)
 * Gates
-* Tools (e.g. Money, Tooth Brush, Stone) u Gate Control Mechanisms
-5. MVP Milestones
-Week 1 (2/10 – 2/13/2015)
+* Tools (e.g. Money, Tooth Brush, Stone) 
+* Gate Control Mechanisms
+# MVP Milestones
+## Week 1 (2/10 – 2/13/2015)
 * Implement platformer physics
 * Add gravity to all entities/objects
 * Entity Movement
 * Moving policies
 * Moving gate control mechanisms
 * Control Scheme for throwing items
-Week 2 (2/16 – 2/20/2015) - finishing a playable build
+## Week 2 (2/16 – 2/20/2015) - finishing a playable build
 * Design layout of one single prison cell
 * Integrate gate control mechanism and throwing items to finish opening gate Week 3 (2/23 – 2/27/2015)
 * Finish and polish gate control mechanism and items’ throwing
