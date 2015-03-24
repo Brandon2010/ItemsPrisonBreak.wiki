@@ -67,9 +67,17 @@ The mechanisms and policies can be moving while the player is trying to pass the
 * Enrich level design
 * Design level layout for level 2
 
-## Week 7 (3/25 - 3/31/2015) - Level selection / Level 2
+## Week 7 (3/25 - 3/31/2015) - Level 2  
+* Finish item switching mechanism  
+* Implement item hierarchy design  
+* Finish Level 2 level layout  
+* Add asset list  
 
-## Week 8 (4/1 - 4/7) - Refine item / obstacle design
+
+## Week 8 (4/1 - 4/7) - Refine item / obstacle design  
+* Level selection  
+* Design/Implement obstacle system  
+* Implement throwing items  
 
 ## Week 9 (4/8 - 4/14) - Level 3 / Polish interactions
 
