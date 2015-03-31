@@ -8,10 +8,10 @@
 
 ## Week 7 (3/23 – 3/27/2015)
 
-1.Continue to finish the memory model (presentation)  
-2.Pick Word Mechanism  
-3.Design the level transition  
-    - Add one monster and a scene
+1.Continue to finish the memory model (presentation)  [ √ ]
+2.Pick Word Mechanism  [ √ ]
+3.Design the level transition [ √ ] 
+    - Add one monster and a scene  [ √ ]
 
 ## Week 8 (3/30 – 4/3/2015)
 
@@ -21,7 +21,7 @@
 3. Design and refine the level transition mechanism.
 
 ## Week 9 (4/6 – 4/10/2015)
-1.Design and implement different monsters and different word choosing mechanism
+1.Design and implement different monsters and different word choosing mechanism  
 2. Implement most levels
 
 ## Week 10 (4/13 – 4/17/2015)
