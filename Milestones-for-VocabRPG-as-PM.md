@@ -17,8 +17,8 @@
 
 1.Display the relationship between character and memory model
     - Hero's HP and attack strength  
-2. Design difficulty change 
-3. Design and refine the level transition mechanism.
+2. Design difficulty change   
+3. Design and refine the level transition mechanism.  
 
 ## Week 9 (4/6 – 4/10/2015)
 1.Design and implement different monsters and different word choosing mechanism  
