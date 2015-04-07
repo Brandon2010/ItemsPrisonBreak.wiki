@@ -21,15 +21,15 @@
 3. Design and refine the level transition mechanism.  
 
 ## Week 9 (4/6 – 4/10/2015)
-1.Design and implement different monsters and different word choosing mechanism  
+1. Design and implement different monsters and different word choosing mechanism  
 2. Implement most levels
 
 ## Week 10 (4/13 – 4/17/2015)
-1.Polish and finish the user data management system and memory model
+1. Polish and finish the user data management system and memory model
 
 ## Week 11 (4/20 – 4/24/2015)
-1.Design and implement the start page of the game  
-2.Integrated Analytics
+1. Design and implement the start page of the game  
+2. Integrated Analytics
 
 ## Week 11 (4/27 – 5/1/2015)
-1.Prepare for the game presentation
+1. Prepare for the game presentation
