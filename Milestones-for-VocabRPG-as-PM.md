@@ -3,8 +3,8 @@
 ## Week 6 (3/16 – 3/20/2015)
 
 
-1. Start to develop the user data management system  
-2. Show the user’s status in the screen
+1. Start to develop the user data management system  [ √ ]  
+2. Show the user’s status in the screen  [ √ ]
 
 ## Week 7 (3/23 – 3/27/2015)
 
