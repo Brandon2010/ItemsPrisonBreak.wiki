@@ -23,9 +23,12 @@
 ## Week 9 (4/6 – 4/10/2015)
 1. Design and implement different monsters and different word choosing mechanism  
 2. Implement most levels
+3. Poster
+4. Design and implement main interface and other necessary interface
 
 ## Week 10 (4/13 – 4/17/2015)
 1. Polish and finish the user data management system and memory model
+2. Automatic Testing to design different difficulties
 
 ## Week 11 (4/20 – 4/24/2015)
 1. Design and implement the start page of the game  
