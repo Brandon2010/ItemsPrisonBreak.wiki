@@ -1,5 +1,4 @@
 # Objective
-Game Design Items Prison Break Xi Wang (xiw1)
 Assume you are in a prison guarded by many different mechanisms and polices when you awake. The only target is to get you out of here. You can collect different goods and tools in different gates and you must use these goods and tools to help you open the gates without attracting polices’ attentions.
 # Gameplay Mechanics
 The game uses normal platformer physics. A player can only use tools or goods they collect before to throw to different mechanisms to open the gate in each level. The world contains player, polices, platforms (different prison scenes), different door opening mechanisms and tools (e.g. money, iron pod, stone, knife, toothbrush). After finishing one level, the player may be able to get a tool which can be very useful in later levels.
