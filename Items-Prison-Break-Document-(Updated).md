@@ -74,9 +74,9 @@ The mechanisms and policies can be moving while the player is trying to pass the
 
 
 ## Week 8 (4/1 - 4/7) - Refine item / obstacle design  
-* Level selection  
-* Design/Implement obstacle system  
-* Implement prototypes of throwing items (CCB file)    
+* [ √ ] Level selection  
+* [ √ ] Design/Implement obstacle system  
+* [ √ ] Implement prototypes of throwing items (CCB file)    
 
 ## Week 9 (4/8 - 4/14) - Level 3 / Polish interactions
 * Finish level 3  
