@@ -79,11 +79,11 @@ The mechanisms and policies can be moving while the player is trying to pass the
 * [ √ ] Implement prototypes of throwing items (CCB file)    
 
 ## Week 9 (4/8 - 4/14) - Level 3 / Polish interactions
-* Finish level 3  
-* Animations  
-* Design level 4 & 5  
-* Poster  
+* Finish level 3  [ √ ]  
+* Animations  [ √ ]  
+* Design level 4 & 5  [ √ ]  
+* Poster  [ √ ]  
 
-## Week 10 (4/15 - 4/21) - Level 4 & 5
+## Week 10 (4/15 - 4/21) - Level 4 & 5[ √ ]  
 
-## Week 11 (4/22 - 4/28) - Level 5 / Game test / Final refinement
+## Week 11 (4/22 - 4/28) - Level 5 / Game test / Final refinement[ √ ]  
